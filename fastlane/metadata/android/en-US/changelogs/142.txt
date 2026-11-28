@@ -1,0 +1,13 @@
+Following someone with a long history no longer crashes the app.
+
+On opening, Ayni used to pull the whole history of everyone it follows into
+memory at once, and on a phone with months of data behind it that could abort
+the app before it finished loading. It now loads only recent days by default
+and reaches back no further than it needs to, so a long history onboards
+without the startup crash.
+
+Ayni now tells you why the numbers stopped, instead of only going quiet. When a
+reading is overdue it says whether the sensor ended, the signal dropped out of
+range, the loop was stopped, or the phone you follow went offline — and when it
+cannot tell, it says that plainly rather than guessing. The person you follow
+sends this alongside their data; nothing you do is required.
